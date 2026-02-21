@@ -1,4 +1,4 @@
-# 🚀 VectorShift Frontend Technical Assessment
+# 🚀 Pipeline Builder Frontend Technical Project
 
 ## Overview
 
@@ -210,19 +210,19 @@ src/
 
 ## Main Interface
 
-<img src="./screenshots/Ui_overview.png" width="900" />
+<img src="./frontend/screenshots/Ui_overview.png" width="900" />
 
 ## Cycle Detection Result
 
-<img src="./screenshots/Cycle_detected_Case.png" width="600" />
+<img src="./frontend/screenshots/Cycle_detected_Case.png" width="600" />
 
 ## Dynamic Text Node Handles
 
-<img src="./screenshots/text-node-dynamic.png" width="600" />
+<img src="./frontend/screenshots/text-node-dynamic.png" width="600" />
 
 ## Valid DAG Detection Result
 
-<img src="./screenshots/Valid_Dag_case.png" width="600" />
+<img src="./frontend/screenshots/Valid_Dag_case.png" width="600" />
 
 ---
 
